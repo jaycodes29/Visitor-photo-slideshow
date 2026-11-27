@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Visitor Photo Upload</title><link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Visitor Photo Slideshow</h1>
+    <p>Share photos for the community display.</p>
+    <form id="uploadForm">
+      <label for="name">Your name</label>
+      <input id="name" name="name" maxlength="80" required placeholder="Enter your name">
+      <label for="photos">Choose photos (up to 10, max 5 MB each)</label>
+      <input id="photos" name="photos" type="file" accept="image/jpeg,image/png,image/webp" multiple required>
+      <label class="consent"><input type="checkbox" name="consent" id="consent">
+        I agree that these photos may be shown on the public slideshow.
+      </label>
+      <button type="submit">Upload photos</button>
+    </form>
+    <p id="message" role="status"></p>
+    <a href="/display" target="_blank">Open display slideshow</a>
+  </main>
+  <script src="/static/upload.js"></script>
+</body>
+</html>
